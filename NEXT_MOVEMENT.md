@@ -4,12 +4,12 @@
 
 ## Assignment
 
-Review and revise the first Episode 1 Fountain draft without expanding the
-mythology.
+Complete and validate the industry proof-of-concept package from the revised
+Episode 1 presentation draft without expanding the mythology.
 
 ## Begins
 
-`episodes/season-01/E01/E01_script.fountain`
+`development/audits/MANA_PROOF_OF_CONCEPT_AUDIT.md`
 
 ## Dramatic purpose
 
@@ -26,8 +26,11 @@ preventing execution matters more than winning.
 
 ## Must change
 
-Any draft beat that does not express the locked scene design with actor-playable
-behaviour, exact geography and economical prose.
+- external documents must reconcile to the revised screenplay;
+- the presentation PDF must render and pass visual inspection;
+- the condensed proof may be added only if it remains a complete mini-drama;
+- Set must be expressed through evidence and infrastructure;
+- and every provisional choice must remain labelled.
 
 ## Must remain unresolved
 
@@ -48,9 +51,11 @@ behaviour, exact geography and economical prose.
 
 ## Stopping point
 
-A review decision: approve the draft as canon, request a targeted revision or
-reject one or more provisional choices.
+A validated submission package on a draft pull request, ready for creator
+review but not merged or promoted to approved canon.
 
 ## Required deliverable
 
-One revised Fountain draft and regenerated PDF if changes are accepted.
+Presentation and, if justified, condensed Fountain/PDF versions; performance,
+emotional, image and retention ledgers; buyer-facing one-page, series, visual
+and production documents; validation results; and a draft PR.

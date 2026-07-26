@@ -5,15 +5,24 @@ Open questions are not permission to invent canon silently.
 ## Priority: Episode 1 approval
 
 1. Approve or replace Sera as the Acrobat's older sister and former movement
-   partner.
+   partner. Current recommendation: retain.
 2. Approve or replace the debt: he used her last dose after promising not to
-   play and must replace it.
-3. Is the freight-transfer annex the preferred opening location?
-4. Are the three provisional adaptations strong enough and visually clear?
-5. Approve or replace the ceramic contact puncture tool.
-6. Approve or replace the attacker surviving in lift-cage containment.
+   play and must replace it. Current recommendation: retain.
+3. Approve or replace the freight-transfer annex. Current recommendation:
+   retain with one hero breakaway effect.
+4. Approve or replace the three provisional adaptations. Current
+   recommendation: retain with clarified performance costs.
+5. Approve or replace the ceramic contact puncture tool. Current
+   recommendation: retain.
+6. Approve or replace the attacker surviving in padded lift-gate containment.
+   Current recommendation: retain.
 7. Approve or replace sparse non-diegetic system text without a floating HUD.
-8. Approve or replace the approximately eight-minute runtime.
+   Current recommendation: retain.
+8. Approve or replace the approximately eight-minute presentation runtime.
+   Current recommendation: retain.
+9. Approve a separate condensed proof for buyer review without treating it as
+   the canonical episode. Current recommendation: create after Version A is
+   stable.
 
 ## Character
 

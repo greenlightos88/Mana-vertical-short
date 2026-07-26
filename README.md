@@ -12,6 +12,8 @@ fully controls.
 - Episodes 1–3 movement: **PROVISIONAL**
 - Episode 1 scene design: **UNDER REVIEW**
 - Episode 1 screenplay: **PROVISIONAL DRAFT / UNDER REVIEW**
+- Proof-of-concept audit: **COMPLETE**
+- Industry submission package: **IN DEVELOPMENT**
 - Latest approved screenplay: none
 - Current review PDF:
   `episodes/season-01/E01/E01_script.pdf`
@@ -47,7 +49,7 @@ BRANCH CONVENTION: agent/<coherent-scope>
 COMMIT CONVENTION: concise descriptive imperative
 PULL-REQUEST POLICY: draft PR; user approval required before canon
 NEVER EDIT MANUALLY: generated screenplay PDFs
-CURRENT ASSIGNMENT: review Episode 1 Fountain draft and provisional decisions
+CURRENT ASSIGNMENT: validate and package the elevated Episode 1 proof of concept
 ```
 
 ## Working file map
@@ -66,16 +68,8 @@ CURRENT ASSIGNMENT: review Episode 1 Fountain draft and provisional decisions
 
 ## Immediate next task
 
-Review the provisional Episode 1 draft and decide:
+Render and visually validate the revised presentation screenplay, reconcile the
+external submission documents to it and test whether the condensed proof
+retains emotional causality.
 
-- the Acrobat's debt and recipient,
-- the freight-transfer-annex geography,
-- the three temporary adaptations,
-- the unregistered execution specialist,
-- the ceramic execution tool,
-- the sparse system-text presentation,
-- the five-second surveillance loss,
-- and the approximately eight-minute target.
-
-Only after these decisions and the pages are accepted should Episode 1 be
-labelled approved canon.
+Only explicit creator approval can label Episode 1 approved canon.

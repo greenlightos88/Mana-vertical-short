@@ -12,13 +12,11 @@
 - Assassin is official winner.
 - Acrobat physically receives or can retrieve the reward dose.
 - Tank survives an execution attempt after elimination.
-- Fourth attacker is no longer an immediate physical threat; exact disposition
-  remains unresolved.
-- Set designates the three as recruitment candidates.
+- Fourth attacker survives with his tool arm contained by the lift-cage gate.
+- Set orders the three players recovered together.
 - Each fighter possesses specific evidence of the others' restraint.
 
 ## E02 entry requirement
 
-All three wake in Set recovery with incomplete agreement about what happened
-after the attacker was contained.
-
+All three enter Set recovery unaware that five seconds are absent from the
+hard-wired record.

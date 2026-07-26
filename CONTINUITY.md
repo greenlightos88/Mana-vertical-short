@@ -43,6 +43,7 @@ provisional Episode 1 draft exists under review.
 - one sealed reward injector,
 - three consumed entry injectors or puncture evidence,
 - match-status display or perception,
+- Sera's worn empty injector sleeve and damaged phone,
 - and the fourth attacker's physical execution tool.
 
 Exact visual interface and tool design remain provisional.
@@ -77,9 +78,11 @@ deliberate murder occurring in front of them.
 - Tank contributes to containment through the lift-control pedal.
 - Assassin resumes and wins the match.
 - Assassin places the reward beside the eliminated Acrobat after seeing Sera's
-  message.
-- Set's recording lacks five seconds and marks the three as one candidate
-  configuration.
+  marked sleeve and broken-promise message.
+- Set's hard-wired recording lacks five seconds and orders the three recovered
+  together.
+- The attacker remains alive with his tool arm contained by the padded lift
+  gate.
 
 This state becomes current continuity only after the Episode 1 draft is
 approved.
