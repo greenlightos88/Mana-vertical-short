@@ -13,10 +13,13 @@ fully controls.
 - Episode 1 scene design: **UNDER REVIEW**
 - Episode 1 screenplay: **PROVISIONAL DRAFT / UNDER REVIEW**
 - Proof-of-concept audit: **COMPLETE**
-- Industry submission package: **IN DEVELOPMENT**
+- Industry submission package: **UNDER REVIEW**
+- Immediately producible condensed path: **UNDER REVIEW**
 - Latest approved screenplay: none
 - Current review PDF:
   `episodes/season-01/E01/E01_script.pdf`
+- Condensed review PDF:
+  `condensed/what-we-can-do-now/MANA_CONDENSED_SCRIPT.pdf`
 
 Nothing becomes approved canon merely because it is committed or rendered.
 
@@ -49,7 +52,7 @@ BRANCH CONVENTION: agent/<coherent-scope>
 COMMIT CONVENTION: concise descriptive imperative
 PULL-REQUEST POLICY: draft PR; user approval required before canon
 NEVER EDIT MANUALLY: generated screenplay PDFs
-CURRENT ASSIGNMENT: validate and package the elevated Episode 1 proof of concept
+CURRENT ASSIGNMENT: review the one-room immediately producible proof of concept
 ```
 
 ## Working file map
@@ -65,11 +68,12 @@ CURRENT ASSIGNMENT: validate and package the elevated Episode 1 proof of concept
 - `NEXT_MOVEMENT.md` — one immediate writing objective
 - `REJECTED_APPROACHES.md` — discarded directions and reasons
 - `PRODUCTION_NOTES.md` — vertical and practical production guidance
+- `condensed/what-we-can-do-now/` — parallel one-room production path
 
 ## Immediate next task
 
-Render and visually validate the revised presentation screenplay, reconcile the
-external submission documents to it and test whether the condensed proof
-retains emotional causality.
+Review the one-room condensed screenplay, confirm its provisional character and
+containment choices, then assess an actual basement before locking stunt or
+rigging methods.
 
 Only explicit creator approval can label Episode 1 approved canon.

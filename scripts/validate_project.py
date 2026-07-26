@@ -7,6 +7,8 @@ import re
 import sys
 from pathlib import Path
 
+from pypdf import PdfReader
+
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = [
@@ -41,6 +43,22 @@ REQUIRED = [
     "submission/MANA_VISUAL_LANGUAGE.md",
     "submission/MANA_PRODUCTION_OVERVIEW.md",
     "submission/INTERNAL_REVIEW_CHECKLIST.md",
+    "condensed/what-we-can-do-now/README.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_SCOPE_OVERRIDE.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_AUDIT.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_OUTLINE.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_SCENE_DESIGN.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_SCRIPT.fountain",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_SCRIPT.pdf",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_PERFORMANCE_NOTES.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_ACTION_DESIGN.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_STUNT_AND_RIGGING_PLAN.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_SHOT_STRATEGY.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_PRODUCTION_PLAN.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_REHEARSAL_PLAN.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_SAFETY_NOTES.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_ONE_PAGE.md",
+    "condensed/what-we-can-do-now/MANA_CONDENSED_REVISION_NOTES.md",
 ]
 
 
@@ -95,6 +113,8 @@ def main() -> None:
         ROOT / "submission/MANA_SERIES_OVERVIEW.md",
         ROOT / "submission/MANA_VISUAL_LANGUAGE.md",
         ROOT / "submission/MANA_PRODUCTION_OVERVIEW.md",
+        ROOT / "condensed/what-we-can-do-now/MANA_CONDENSED_ONE_PAGE.md",
+        ROOT / "condensed/what-we-can-do-now/MANA_CONDENSED_PRODUCTION_PLAN.md",
     ]
     for path in external_files:
         if not path.is_file():
@@ -102,6 +122,56 @@ def main() -> None:
         external_text = path.read_text(encoding="utf-8")
         if re.search(r"\b(TBD|PLACEHOLDER|INSERT HERE)\b", external_text, re.I):
             errors.append(f"external placeholder remains: {path.relative_to(ROOT)}")
+        for pattern in [
+            r"\bNetflix (?:has )?(?:commissioned|reviewed|requested|approved)\b",
+            r"\bconfirmed (?:Netflix|distributor) (?:attachment|commission|deal)\b",
+        ]:
+            if re.search(pattern, external_text, re.I):
+                errors.append(
+                    f"unsupported distributor claim: {path.relative_to(ROOT)}"
+                )
+
+    immediate = (
+        ROOT
+        / "condensed/what-we-can-do-now/MANA_CONDENSED_SCRIPT.fountain"
+    )
+    immediate_pdf = (
+        ROOT
+        / "condensed/what-we-can-do-now/MANA_CONDENSED_SCRIPT.pdf"
+    )
+    if immediate.is_file():
+        immediate_text = immediate.read_text(encoding="utf-8")
+        for marker in [
+            "PROVISIONAL — CONDENSED VERSION ONLY",
+            "SERA: YOU PROMISED. BRING MINE HOME.",
+            "PLAYERS ACTIVE: TWO",
+            "MATCH COMPLETE",
+            "Wasn't yours.",
+            "CANDIDATE CONFIGURATION: THREE",
+            "END OF PROOF",
+        ]:
+            if marker not in immediate_text:
+                errors.append(f"immediate proof missing marker: {marker}")
+        for role in [
+            "THE ACROBAT",
+            "THE ASSASSIN",
+            "THE TANK",
+            "THE EXECUTIONER",
+        ]:
+            if role not in immediate_text:
+                errors.append(f"immediate proof missing performer: {role}")
+        scene_headings = re.findall(r"(?m)^INT\..+$", immediate_text)
+        if scene_headings != ["INT. BASEMENT ROOM - NIGHT"]:
+            errors.append(
+                "immediate proof must contain one basement scene heading"
+            )
+
+    if immediate_pdf.is_file():
+        page_count = len(PdfReader(str(immediate_pdf)).pages)
+        if page_count != 6:
+            errors.append(
+                f"immediate proof PDF must be title plus five pages; got {page_count}"
+            )
 
     if errors:
         print("\n".join(errors), file=sys.stderr)
@@ -109,7 +179,7 @@ def main() -> None:
 
     print(
         f"PASS: {len(REQUIRED)} required files, Fountain invariants, "
-        "submission sync and external placeholder checks"
+        "submission sync, condensed proof and external placeholder checks"
     )
 
 

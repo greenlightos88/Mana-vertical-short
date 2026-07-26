@@ -24,6 +24,21 @@ Open questions are not permission to invent canon silently.
    the canonical episode. Current recommendation: create after Version A is
    stable.
 
+## Priority: immediately producible condensed path
+
+1. Approve or replace the one-basement-room proof as the immediate production
+   path. Current recommendation: approve for location assessment.
+2. Approve or replace Heavy Force, heightened spatial perception and the
+   match-provided baton as condensed-version-only adaptations.
+3. Approve or replace the baton-under-table reveal.
+4. Approve or replace Tank's table-assisted elimination.
+5. Approve or replace the rear-door containment and baton restraint.
+6. Confirm whether the optional lateral wire assist adds enough value after a
+   real location and rigger review.
+7. Approve or replace `CANDIDATE CONFIGURATION: THREE` as the final Set text.
+8. Confirm the exact basement, stair, table, door and fixed-pipe conditions
+   before stunt methods are locked.
+
 ## Character
 
 - Principal names
