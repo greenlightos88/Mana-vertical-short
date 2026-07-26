@@ -17,6 +17,7 @@ episode's canon or production design.
 - Minimal dialogue.
 - One optional basic wire-assisted movement.
 - Complete dramatic movement rather than trailer or montage.
+- Six-page PDF including title, generated from the Fountain source.
 
 ## Script decisions
 
@@ -94,6 +95,18 @@ episode's canon or production design.
 - Three-person containment reads low-to-high in 9:16.
 - No essential beat depends on a wide horizontal master.
 
+## PDF review
+
+- Letter page size.
+- Courier screenplay typography.
+- Title page and five numbered screenplay pages.
+- Scene heading, system states, dialogue, transition and end marker visually
+  inspected.
+- Single-line active state revised from `TWO ACTIVE` to
+  `PLAYERS ACTIVE: TWO` after visual review found the renderer could otherwise
+  misclassify it as a character cue.
+- Final Fountain and PDF state are synchronized.
+
 ## Rejected alternatives
 
 ### Rebuild the freight annex in miniature
@@ -159,4 +172,3 @@ Set text remain under review.
 
 The script renders to five screenplay pages plus title. No deviation from the
 four-to-six-page target is required.
-
