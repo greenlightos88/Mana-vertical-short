@@ -34,7 +34,9 @@ lift shaft. Three players remain. One dose is the reward.
 7. **Official finish** — The match remains active. Assassin defeats the injured
    Acrobat cleanly.
 8. **Reward / observation** — Assassin places the dose within Acrobat's reach.
-   Set flags the three not as the strongest players but as a possible unit.
+   A prepared Set mobile unit fails to recover five missing seconds and orders
+   the three recovered together. The episode returns to the dose against Sera's
+   empty sleeve.
 
 ## Irreversible outcome
 
@@ -45,4 +47,3 @@ incentive. Set has the behavioural basis to recruit them.
 
 Who entered the match to execute an eliminated player, and why does Set value
 the three acting as one?
-

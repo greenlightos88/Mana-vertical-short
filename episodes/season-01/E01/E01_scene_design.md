@@ -30,9 +30,14 @@ The Acrobat owes the dose to a close former movement partner who gave him her
 last dose after he promised not to play again. Their exact relationship and
 names remain unapproved.
 
-For Episode 1, the screenplay needs only one concrete proof: a damaged voice
-message or marked empty injector establishing, without exposition, that the
-reward belongs to someone waiting.
+For Episode 1, the screenplay uses three pieces of one restrained proof:
+
+- a worn injector sleeve marked `SERA`,
+- a lock-screen image of Sera and the Acrobat in matching movement harnesses,
+- and the message `YOU PROMISED. BRING MINE HOME.`
+
+Together they establish shared history, a broken promise and an owed dose
+without explaining the relationship.
 
 The debt works because it turns his established flaw into immediate action:
 someone else has already paid for his freedom.
@@ -80,7 +85,7 @@ Employer and identity remain unknown.
 
 ### Irreversible relationship change
 
-- Acrobat gives up the route to the dose.
+- Acrobat gives up his clean elimination line through the Assassin.
 - Assassin gives up an uncontested winning strike.
 - Tank, unable to command space, must trust information through eye line and
   breath.
@@ -135,8 +140,8 @@ LAST PLAYER ACTIVE
 
 The delivery method remains a production decision.
 
-He checks a marked empty injector or unheard voice message for half a second,
-then conceals it.
+He checks the Sera-marked empty sleeve and one message for half a second, then
+checks the object again before his injured hand.
 
 ## Turn
 
@@ -209,9 +214,10 @@ across the forearm to avoid the shaft.
 
 ### Tank advantage
 
-Tank drives the lift cage into the catwalk support from below. Planted, Density
-Lock turns a short shoulder movement into structural displacement. The catwalk
-tilts toward ground level.
+Tank drives the counterweighted lift cage against its guide from below.
+Planted, Density Lock turns a short shoulder movement into a controlled
+structural displacement. The catwalk tilts toward ground level without becoming
+a second collapse effect.
 
 ### Tank cost
 
@@ -288,11 +294,12 @@ he uses shoulder pressure and short-range position.
 Assassin attacks Tank's balance only after Tank commits to a planted finish.
 Tank's density makes the counter insufficient.
 
-Acrobat sees the cracked lift threshold. He performs panic, then commits Carried
-Vector into a column run.
+Acrobat sees the cracked lift threshold. He manufactures panic through shortened
+breath and searching eyes, then steadies and commits Carried Vector into a
+column run.
 
-Assassin understands first. Instead of attacking Acrobat, he cuts a tension
-strap holding the damaged threshold plate.
+Assassin understands first. Instead of attacking Acrobat, he cuts the bent
+tension pin holding the damaged threshold plate.
 
 Acrobat hits Tank high. The plate fails low.
 
@@ -368,8 +375,9 @@ base of the skull.
 
 Tank cannot lift an arm. He shifts his eyes to Acrobat.
 
-Acrobat has a clear path past Assassin toward the reward position. He also has
-one functional grip and an adaptation that punishes stopping.
+Acrobat has a clean commitment line through Assassin. One elimination would
+leave him alone with the dose. He also has one functional grip and an adaptation
+that punishes stopping.
 
 Assassin sees both the path and the execution tool.
 
@@ -460,7 +468,7 @@ for one beat.
 Assassin uses the attacker's committed attempt to finish Acrobat and redirects
 the weapon arm into the rising cage gate.
 
-The gate traps the arm and tool without severing it.
+Padded practical bars trap the arm and tool without crushing it.
 
 Acrobat's remaining momentum drives the attacker into the cage wall.
 
@@ -468,13 +476,10 @@ The attacker is contained, not confirmed dead.
 
 ## Turn
 
-For a brief interval, sound and movement interrupt. The exact anomaly is not
-subjectively legible in Episode 1.
+No subjective glitch interrupts the cooperation image. The five-second
+surveillance loss is discovered afterward through Set's hard-wired record.
 
-When continuity resumes, the execution tool is no longer where it fell or one
-minor physical state has changed. None of the fighters has time to process it.
-
-This plants Episode 2's evidence without turning Episode 1 into a glitch tease.
+This plants Episode 2's evidence without turning the climax into a glitch tease.
 
 ## Choice
 
@@ -494,14 +499,14 @@ erase competition.
 
 ## Withheld
 
-Exact missing interval and attacker disposition require final decision before
-screenplay drafting.
+The attacker survives contained in the cage. The exact cause of the missing
+interval remains unresolved.
 
 ---
 
 # Scene 6 — The Match Collects Its Due
 
-**Location:** Ground lane / reward position / Set observation reveal  
+**Location:** Ground lane / Set mobile observation unit
 **Estimated duration:** 60–90 seconds
 
 ## Entry condition
@@ -540,8 +545,8 @@ COMPLETE
 
 The reward injector releases to Assassin.
 
-He studies the marked empty injector or message token Acrobat protected. He
-does not ask for an explanation.
+He studies Sera's marked empty sleeve and the broken-promise message Acrobat
+protected. He does not ask for an explanation.
 
 ## Choice
 
@@ -554,14 +559,16 @@ still.
 
 ## Information revealed
 
-Set has monitored the match. An observer marks all three as a single candidate
-record or equivalent operational designation.
+Set has monitored the match from a practical mobile unit with three trauma cases
+already prepared. Its hard-wired record is missing five seconds. The observer
+cannot recover them and marks the three players `RECOVER TOGETHER`.
 
 Do not introduce Nya by name or face.
 
 ## Exit condition
 
-The three fighters are physically separated but behaviourally connected.
+The episode returns to the dose resting against Sera's sleeve. The Acrobat's
+fingers curl beside both but do not yet take either.
 
 ## Relationship change
 
@@ -709,19 +716,21 @@ creates the final containment mechanism.
 
 ### Risk: Set reveal feels familiar
 
-Mitigation: Set does not celebrate power. It identifies anti-incentive unit
-behaviour as the anomaly worth recruiting.
+Mitigation: Set is expressed through prepared trauma cases, hard-wired
+surveillance, failed evidence recovery and an operational instruction. It acts
+on anti-incentive unit behaviour rather than admiring power.
 
 ## Audit result
 
-**PASS FOR DRAFTING, SUBJECT TO FOUR EXPLICIT PROVISIONAL DECISIONS:**
+**REVISED FOR PRESENTATION DRAFT, WITH SIX EXPLICIT PROVISIONAL DECISIONS:**
 
-1. Exact recipient and form of Acrobat's debt
-2. Final physical design of match information
-3. Fourth attacker's disposition after containment
-4. Episode runtime
+1. Sera remains older sister and former movement partner
+2. The debt remains a dose taken after a broken promise
+3. Match information remains sparse, non-physical system text
+4. The contact tool remains short and ceramic
+5. The attacker survives lift-cage containment
+6. The presentation runtime remains approximately eight minutes
 
 The scene sequence, character turns, action logic and relationship consequence
 are strong enough to support one screenplay draft without uncontrolled
 mythology expansion.
-
