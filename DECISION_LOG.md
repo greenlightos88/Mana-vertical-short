@@ -171,3 +171,33 @@ mid-climax continuity interruption and the generic unknown observation room.
 **Source:**
 Industry proof-of-concept execution prompt and committed audit
 `development/audits/MANA_PROOF_OF_CONCEPT_AUDIT.md`; awaiting creator approval.
+
+## 2026-07-25 — Create a parallel immediately producible proof
+
+**Decision:**
+Develop a separate condensed MANA proof of concept under
+`condensed/what-we-can-do-now/`. It uses one basement room, two stair
+entrances, one rear service door, a central table, a small Mana box, four
+performers, practical stunt action and no more than one basic wire-assisted
+movement. It preserves the larger Episode 1 rather than replacing or rewriting
+it.
+
+**Rationale:**
+The freight-transfer-annex version proves the larger presentation ambition but
+requires infrastructure beyond the creator's immediate production path. A
+parallel version can concentrate the same match, murder and moral-choice engine
+around trained stunt performance.
+
+**Status:**
+ACTIVE — CONDENSED VERSION ONLY; screenplay choices remain PROVISIONAL
+
+**Scope:**
+`condensed/what-we-can-do-now/`, repository navigation and review workflow.
+
+**Supersedes:**
+The earlier assumption that the existing submission condensed screenplay also
+served as the immediately producible version. It remains the condensed
+companion to the presentation episode.
+
+**Source:**
+Explicit creator execution instruction dated July 25, 2026.
