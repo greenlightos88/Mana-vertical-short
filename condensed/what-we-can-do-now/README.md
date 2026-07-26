@@ -2,7 +2,7 @@
 
 **Path status:** UNDER REVIEW  
 **Canon status:** Parallel production path; not approved canon  
-**Screenplay status:** In development  
+**Screenplay status:** PROVISIONAL / UNDER REVIEW
 **Purpose:** Immediately producible three-to-five-minute vertical proof of concept
 
 This directory contains the one-basement-room version of MANA designed around
@@ -36,7 +36,7 @@ manually.
 
 ## External sharing
 
-Once the screenplay and PDF are validated, the following may be circulated:
+The following validated files may be circulated for review:
 
 - `MANA_CONDENSED_SCRIPT.pdf`
 - `MANA_CONDENSED_ONE_PAGE.md`
@@ -60,4 +60,3 @@ professional proof of concept for potential industry circulation.
 
 No file in this directory may imply that Netflix or any other distributor has
 commissioned, reviewed, requested or attached itself to MANA.
-
