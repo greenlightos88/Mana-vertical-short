@@ -37,6 +37,6 @@ and never written as slow-minded.
 ## Episode 1 turn
 
 After elimination removes his territorial agency, he remains conscious during
-an execution attempt. His inability to move must not remove performance or
-choice.
-
+an execution attempt. His inability to move does not remove performance or
+choice: a controlled double breath warns the Acrobat, and millimetres of foot
+rotation place his deadened leg on the lift pedal.

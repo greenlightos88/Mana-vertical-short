@@ -20,8 +20,12 @@ his risks.
 
 **Arc pressure:** Stop moving long enough to choose and remain present.
 
-**Episode 1 provisional need:** Repay a Mana dose taken from someone close to
-him. Exact recipient requires approval.
+**Episode 1 provisional need:** Replace the last Mana dose belonging to Sera,
+his older sister and former movement partner, after taking it despite a promise
+not to play. Exact relationship requires approval.
+
+**Playable evidence:** He protects Sera's empty injector sleeve before his own
+injuries. Humour conceals shame until the final dose leaves him still.
 
 ## The Assassin
 
@@ -82,4 +86,3 @@ By Episode 1's end:
 - and all three possess evidence that the others can act beyond game incentive.
 
 This is not friendship. It is the first credible basis for trust.
-

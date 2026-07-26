@@ -38,8 +38,11 @@ skin, breath, balance or joint integrity.
 
 ## Episode 1 provisional debt
 
-He used the final dose belonging to a close former movement partner or sibling
-after promising he would not. He must replace it tonight.
+He used the final dose belonging to Sera, provisionally his older sister and
+former movement partner, after promising he would not play. He must replace it
+tonight.
 
-Exact identity requires user approval.
+The episode expresses this through a worn sleeve marked `SERA`, a shared
+movement-harness photo and one message: `YOU PROMISED. BRING MINE HOME.`
 
+Exact relationship requires user approval.

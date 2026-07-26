@@ -2,23 +2,23 @@
 
 ## 2026-07-25 — Establish MANA project identity
 
-**Decision:**  
+**Decision:**
 MANA is a prestige vertical-short action drama grounded in physical realism
 until Mana makes reality negotiable.
 
-**Rationale:**  
+**Rationale:**
 The short vertical form controls staging and duration, not dramatic ambition.
 
-**Status:**  
+**Status:**
 LOCKED
 
-**Scope:**  
+**Scope:**
 Entire project.
 
-**Supersedes:**  
+**Supersedes:**
 None.
 
-**Source:**  
+**Source:**
 Explicit user-approved master handoff.
 
 ## 2026-07-25 — Lock opening match architecture
@@ -136,3 +136,38 @@ No prior approved decision.
 **Source:**  
 Writing-agent implementation under the master handoff's provisional-choice
 rule; awaiting user approval.
+
+## 2026-07-25 — Elevate the Episode 1 proof-of-concept design
+
+**Decision:**
+Retain the freight-transfer annex, approximately eight-minute presentation
+target, Carried Vector, Commitment Read, Density Lock, sparse system text,
+ceramic contact tool, surviving attacker and five-second surveillance loss.
+Retain Sera provisionally as the Acrobat's older sister and former movement
+partner. Express the debt through a worn sleeve marked `SERA`, a shared
+movement-harness image and the message `YOU PROMISED. BRING MINE HOME.` Move the
+missing interval out of the subjective climax and into Set's hard-wired record.
+Present Set through a prepared mobile recovery unit and return the final image to
+the dose against Sera's sleeve.
+
+**Rationale:**
+The audit found the opening architecture strong but emotionally
+under-distributed. These revisions place the Acrobat's self-authored obligation
+inside the first thirty seconds, preserve the three-person action engine,
+clarify production and prevent the institutional tag from replacing the dose's
+emotional residue.
+
+**Status:**
+PROVISIONAL
+
+**Scope:**
+Episode 1 presentation screenplay, scene design, performance guidance,
+continuity, production planning and submission package.
+
+**Supersedes:**
+The prior transactional message `YOU TOOK MINE. BRING BACK ONE`, the subjective
+mid-climax continuity interruption and the generic unknown observation room.
+
+**Source:**
+Industry proof-of-concept execution prompt and committed audit
+`development/audits/MANA_PROOF_OF_CONCEPT_AUDIT.md`; awaiting creator approval.
