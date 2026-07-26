@@ -1,7 +1,7 @@
 # MANA — Condensed Stunt and Rigging Plan
 
-**Status:** UNDER REVIEW  
-**Authority:** Planning document only  
+**Status:** UNDER REVIEW
+**Authority:** Planning document only
 **Cast assumption:** Principal performers are trained stunt professionals
 
 No anchor, load path, rigging method, contact level or landing system is final
@@ -116,4 +116,3 @@ remain screen-only targets.
 
 Any department may require the practical alternative without changing the
 dramatic beat.
-

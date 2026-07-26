@@ -1,7 +1,7 @@
 # MANA — Condensed Action Design
 
-**Status:** UNDER REVIEW  
-**Function:** Dramatic and stunt-development bridge  
+**Status:** UNDER REVIEW
+**Function:** Dramatic and stunt-development bridge
 **Limit:** This document does not replace location assessment or physical rehearsal
 
 ## Action thesis
@@ -284,4 +284,3 @@ repeatable and agreed.
 - choreography that sends a performer into an unexamined stair or doorway;
 - rapid coverage designed to hide an unrepeatable stunt;
 - and additional attacks that do not change advantage or character.
-

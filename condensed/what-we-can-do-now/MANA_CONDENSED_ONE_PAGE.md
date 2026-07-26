@@ -76,4 +76,3 @@ MANA is an independently developed original concept. This condensed screenplay
 is a professional proof of concept under creator review. It does not represent
 a confirmed commission, attachment or distribution agreement with Netflix or
 any other company.
-

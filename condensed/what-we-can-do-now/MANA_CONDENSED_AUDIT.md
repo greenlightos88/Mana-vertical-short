@@ -1,8 +1,8 @@
 # MANA — Condensed Proof-of-Concept Audit
 
-**Audit date:** July 25, 2026  
-**Audited source:** Larger Episode 1 and submission condensed proof on Draft PR #2  
-**Audit status:** COMPLETE  
+**Audit date:** July 25, 2026
+**Audited source:** Larger Episode 1 and submission condensed proof on Draft PR #2
+**Audit status:** COMPLETE
 **Rewrite status:** Not begun at this checkpoint
 
 ## Executive diagnosis
@@ -196,4 +196,3 @@ Proceed with a new one-room screenplay rather than revising
 That file remains the presentation episode's condensed companion. The new
 screenplay is canonical only within this parallel path and remains
 **PROVISIONAL / UNDER REVIEW** until creator approval.
-

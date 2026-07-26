@@ -1,7 +1,7 @@
 # MANA — Condensed Revision Notes
 
-**Status:** ACTIVE  
-**Screenplay:** PROVISIONAL / UNDER REVIEW  
+**Status:** ACTIVE
+**Screenplay:** PROVISIONAL / UNDER REVIEW
 **Last updated:** July 25, 2026
 
 ## Purpose

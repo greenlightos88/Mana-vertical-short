@@ -1,7 +1,7 @@
 # MANA — What We Can Do Now
 
-**Path status:** UNDER REVIEW  
-**Canon status:** Parallel production path; not approved canon  
+**Path status:** UNDER REVIEW
+**Canon status:** Parallel production path; not approved canon
 **Screenplay status:** PROVISIONAL / UNDER REVIEW
 **Purpose:** Immediately producible three-to-five-minute vertical proof of concept
 

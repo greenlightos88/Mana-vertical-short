@@ -1,6 +1,6 @@
 # MANA — Condensed Safety Notes
 
-**Status:** UNDER REVIEW  
+**Status:** UNDER REVIEW
 **Context:** Four trained stunt performers in one basement location
 
 These notes identify the real conditions that determine whether the designed
@@ -148,4 +148,3 @@ Stop and reassess for:
 - or pressure to change contact without rehearsal.
 
 The strongest proof is the one the team can repeat deliberately.
-

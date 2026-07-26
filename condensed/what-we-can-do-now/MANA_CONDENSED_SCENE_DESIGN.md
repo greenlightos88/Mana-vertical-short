@@ -1,8 +1,8 @@
 # MANA — Condensed Scene Design
 
-**Status:** UNDER REVIEW  
-**Canon status:** APPROVED CANON engine; staging PROVISIONAL / CONDENSED VERSION ONLY  
-**Location:** One basement room  
+**Status:** UNDER REVIEW
+**Canon status:** APPROVED CANON engine; staging PROVISIONAL / CONDENSED VERSION ONLY
+**Location:** One basement room
 **Visible cast:** Acrobat, Assassin, Tank, Executioner
 
 The proof is one continuous scene divided into six dramatic movements.
@@ -406,4 +406,3 @@ observed.
 Every movement changes tactical conditions, exposes psychology and creates a
 consequence. No movement exists solely to display a stunt, explain Mana or
 manufacture atmosphere.
-

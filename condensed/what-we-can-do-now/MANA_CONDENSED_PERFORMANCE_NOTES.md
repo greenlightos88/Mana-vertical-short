@@ -1,7 +1,7 @@
 # MANA — Condensed Performance Notes
 
-**Status:** UNDER REVIEW  
-**Use:** Actor-facing preparation for four trained stunt performers  
+**Status:** UNDER REVIEW
+**Use:** Actor-facing preparation for four trained stunt performers
 **Canon status:** Psychology follows approved architecture; Episode 1 specifics remain PROVISIONAL
 
 The characters are not named in the proof. The role labels describe methods,
@@ -243,4 +243,3 @@ restricted methods combine against him.
 | Acrobat / Tank | Movement versus territory | Acrobat accepted debt cost to prevent Tank's murder |
 | Assassin / Tank | Timing versus force | Assassin used Tank's minimal action without reducing him to an object |
 | Trio | Independent competitors | One proven configuration, not friendship |
-

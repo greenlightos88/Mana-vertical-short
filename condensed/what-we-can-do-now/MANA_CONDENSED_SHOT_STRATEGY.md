@@ -1,7 +1,7 @@
 # MANA — Condensed Shot Strategy
 
-**Status:** UNDER REVIEW  
-**Frame:** 9:16 vertical  
+**Status:** UNDER REVIEW
+**Frame:** 9:16 vertical
 **Principle:** Show trained performance in complete phrases
 
 This is a coverage strategy, not a locked shot list. Camera choices must adapt
@@ -180,4 +180,3 @@ If time forces a choice, protect:
 7. official match completion;
 8. dose transfer and stillness;
 9. Set hook.
-

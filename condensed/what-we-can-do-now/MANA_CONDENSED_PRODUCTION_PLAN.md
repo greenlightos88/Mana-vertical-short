@@ -1,6 +1,6 @@
 # MANA — Condensed Production Plan
 
-**Status:** UNDER REVIEW  
+**Status:** UNDER REVIEW
 **Production identity:** Microbudget prestige proof of concept led by professional stunt performance
 
 No budget or equipment package is assumed in this plan.
@@ -220,4 +220,3 @@ destruction or digital superpowers.
 - Is any structural point appropriate for qualified rigging review?
 - Where can pads, spotters and camera be placed without destroying 9:16
   readability?
-

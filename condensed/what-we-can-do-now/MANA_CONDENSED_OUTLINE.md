@@ -1,8 +1,8 @@
 # MANA — What We Can Do Now
 
-**Format:** Premium vertical action proof of concept  
-**Target:** 4–6 screenplay pages / approximately 3–5 finished minutes  
-**Status:** UNDER REVIEW  
+**Format:** Premium vertical action proof of concept
+**Target:** 4–6 screenplay pages / approximately 3–5 finished minutes
+**Status:** UNDER REVIEW
 **Canon status:** Locked engine; execution PROVISIONAL / CONDENSED VERSION ONLY
 
 ## Logline
@@ -227,4 +227,3 @@ Cut to black.
 Each man now possesses evidence that the other two can act outside immediate
 game incentive. The Assassin has made himself responsible for the destination
 of the dose. Set has evidence of a possible three-person configuration.
-

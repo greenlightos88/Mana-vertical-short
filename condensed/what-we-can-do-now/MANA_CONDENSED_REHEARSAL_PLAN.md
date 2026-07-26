@@ -1,6 +1,6 @@
 # MANA — Condensed Rehearsal Plan
 
-**Status:** UNDER REVIEW  
+**Status:** UNDER REVIEW
 **Principle:** Speed is the final layer, not the first proof of commitment
 
 The cast's professional stunt experience permits precise escalation. It does
@@ -157,4 +157,3 @@ possible.
 **Gate:** Stunt coordinator, performers, director and camera agree the result is
 repeatable. Fatigue or changing location conditions return the sequence to a
 lower speed or practical alternative.
-

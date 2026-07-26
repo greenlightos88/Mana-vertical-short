@@ -1,7 +1,7 @@
 # MANA — Condensed Scope Override
 
-**Status:** UNDER REVIEW  
-**Scope:** `condensed/what-we-can-do-now/` only  
+**Status:** UNDER REVIEW
+**Scope:** `condensed/what-we-can-do-now/` only
 **Authority:** Explicit creator execution instruction dated July 25, 2026
 
 ## Mandate
@@ -164,4 +164,3 @@ Keep a beat only if:
 2. it reveals character or changes the moral/tactical condition;
 3. its production value comes from trained performance rather than money;
 4. and it gives a serious viewer a reason to request more.
-
